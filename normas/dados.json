@@ -1,9 +1,9 @@
 {
   "tipo": "indice_publico_legislacao_tjsc_pendentes",
-  "data_base": "2026-12-08",
-  "atualizado_apos_fechamento": "2026-12-08",
+  "data_base": "2026-12-14",
+  "atualizado_apos_fechamento": "2026-12-14",
   "fonte": "Base Mestre privada — índice temático de legislação prioritária TJSC",
-  "metas_prioritarias_pendentes": 234,
+  "metas_prioritarias_pendentes": 233,
   "normas_pendentes": 68,
   "metas_extras_fora_indice": 30,
   "grupos": [
@@ -124,9 +124,8 @@
       "normas": [
         {
           "nome": "Código Penal",
-          "quantidade_metas": 18,
+          "quantidade_metas": 17,
           "metas_pendentes": [
-            "1",
             "2",
             "3",
             "4",

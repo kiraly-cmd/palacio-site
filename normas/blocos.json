@@ -1,0 +1,382 @@
+{
+  "tipo": "reorganizacao_legislacao_tjsc_por_modalidade",
+  "aprovacao": "2026-12-18",
+  "vigencia": "2026-12-18",
+  "origem": "Instrução expressa do usuário para reorganizar página provisória e projetar somente leituras obrigatórias",
+  "fonte_saldos": "base-mestre/legislacao-tjsc-indice-tematico-pendentes.json",
+  "fonte_visual": "normas/dados.json",
+  "criterio": "Bloco 1 contém integralmente as normas de Constituição e Códigos (inclusive CTN, Código Penal Militar e Código Estadual do Meio Ambiente), improbidade, Henry Borel, Marco Civil, arbitragem, execução fiscal, agrotóxicos, patrimônio genético, educação ambiental, CONAMA 378, DL 911, e todas as normas pendentes dos grupos Infância, juventude e família e Direitos humanos, povos tradicionais e inclusão. Bloco 2 contém todas as demais normas pendentes. Não dividir metas de uma norma entre blocos.",
+  "cadencia_legislacao_obrigatoria_dias_regulares": 4,
+  "blocos": [
+    {
+      "id": "1",
+      "titulo": "Bloco 1 — Leitura obrigatória",
+      "modalidade": "leitura_direta_obrigatoria",
+      "uso_projecoes": true,
+      "quantidade_normas": 33,
+      "metas_pendentes": 152,
+      "normas": [
+        {
+          "norma_id": "cf",
+          "nome": "Constituição Federal",
+          "grupo": "Constitucional"
+        },
+        {
+          "norma_id": "cc",
+          "nome": "Código Civil",
+          "grupo": "Civil"
+        },
+        {
+          "norma_id": "cpc",
+          "nome": "Código de Processo Civil",
+          "grupo": "Processual Civil e meios adequados"
+        },
+        {
+          "norma_id": "lei-9307",
+          "nome": "Lei 9.307/1996 — arbitragem",
+          "grupo": "Processual Civil e meios adequados"
+        },
+        {
+          "norma_id": "cp",
+          "nome": "Código Penal",
+          "grupo": "Penal"
+        },
+        {
+          "norma_id": "cpp",
+          "nome": "Código de Processo Penal",
+          "grupo": "Processual Penal e execução"
+        },
+        {
+          "norma_id": "dl-1001",
+          "nome": "Decreto-Lei 1.001/1969 — Código Penal Militar",
+          "grupo": "Penal Militar"
+        },
+        {
+          "norma_id": "ctn",
+          "nome": "Código Tributário Nacional",
+          "grupo": "Tributário e execução fiscal"
+        },
+        {
+          "norma_id": "lei-6830",
+          "nome": "Lei 6.830/1980 — execução fiscal",
+          "grupo": "Tributário e execução fiscal"
+        },
+        {
+          "norma_id": "lei-8429",
+          "nome": "Lei 8.429/1992 — improbidade administrativa",
+          "grupo": "Administrativo e servidores"
+        },
+        {
+          "norma_id": "lei-14675-sc",
+          "nome": "Lei/SC 14.675/2009 — Código Estadual do Meio Ambiente",
+          "grupo": "Ambiental e biodiversidade"
+        },
+        {
+          "norma_id": "lei-13123-2015",
+          "nome": "Lei 13.123/2015 — patrimônio genético",
+          "grupo": "Ambiental e biodiversidade"
+        },
+        {
+          "norma_id": "lei-14785-2023",
+          "nome": "Lei 14.785/2023 — agrotóxicos",
+          "grupo": "Ambiental e biodiversidade"
+        },
+        {
+          "norma_id": "lei-9795",
+          "nome": "Lei 9.795/1999 — educação ambiental",
+          "grupo": "Ambiental e biodiversidade"
+        },
+        {
+          "norma_id": "res-378-conama",
+          "nome": "Res. CONAMA 378/2006 — licenciamento",
+          "grupo": "Ambiental e biodiversidade"
+        },
+        {
+          "norma_id": "dl-911-1969",
+          "nome": "Decreto-Lei 911/1969 — alienação fiduciária",
+          "grupo": "Empresarial, cambiário e propriedade intelectual"
+        },
+        {
+          "norma_id": "lei-12965",
+          "nome": "Lei 12.965/2014 — Marco Civil da Internet",
+          "grupo": "Empresarial, cambiário e propriedade intelectual"
+        },
+        {
+          "norma_id": "dec-3087",
+          "nome": "Decreto 3.087/1999 — adoção internacional",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "dec-99710",
+          "nome": "Decreto 99.710/1990 — Convenção Direitos da Criança",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "regras-beijing",
+          "nome": "Regras de Beijing — justiça juvenil",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "dudc",
+          "nome": "Declaração dos Direitos da Criança",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "dec-3413",
+          "nome": "Decreto 3.413/2000 — subtração internacional de crianças",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "dec-9603",
+          "nome": "Decreto 9.603/2018 — escuta protegida",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "diretrizes-riad",
+          "nome": "Diretrizes de Riad — justiça juvenil",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "lei-10216",
+          "nome": "Lei 10.216/2001 — saúde mental",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "lei-13257",
+          "nome": "Lei 13.257/2016 — primeira infância",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "lei-14344",
+          "nome": "Lei 14.344/2022 — Henry Borel",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "res-165-cnj",
+          "nome": "Res. CNJ 165/2012 — medidas socioeducativas",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "res-295-cnj",
+          "nome": "Res. CNJ 295/2019 — viagem de crianças",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "res-330-cnj",
+          "nome": "Res. CNJ 330/2020 — audiências socioeducativas por vídeo (revogada)",
+          "grupo": "Infância, juventude e família"
+        },
+        {
+          "norma_id": "dec-6949",
+          "nome": "Decreto 6.949/2009 — direitos de pessoas com deficiência",
+          "grupo": "Direitos humanos, povos tradicionais e inclusão"
+        },
+        {
+          "norma_id": "lei-6001",
+          "nome": "Lei 6.001/1973 — Estatuto do Índio",
+          "grupo": "Direitos humanos, povos tradicionais e inclusão"
+        },
+        {
+          "norma_id": "dudh",
+          "nome": "Declaração Universal dos Direitos Humanos",
+          "grupo": "Direitos humanos, povos tradicionais e inclusão"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Bloco 2 — Estudo via ChatGPT",
+      "modalidade": "estudo_guiado_por_chatgpt_sem_cota_diaria_aprovada",
+      "uso_projecoes": false,
+      "quantidade_normas": 35,
+      "metas_pendentes": 81,
+      "normas": [
+        {
+          "norma_id": "res-213-cnj",
+          "nome": "Res. CNJ 213/2015 — audiência de custódia",
+          "grupo": "Processual Penal e execução"
+        },
+        {
+          "norma_id": "res-113-cnj",
+          "nome": "Res. CNJ 113/2010 — execução penal e medidas de segurança",
+          "grupo": "Processual Penal e execução"
+        },
+        {
+          "norma_id": "res-369-cnj",
+          "nome": "Res. CNJ 369/2021 — prisão de gestantes e responsáveis",
+          "grupo": "Processual Penal e execução"
+        },
+        {
+          "norma_id": "res-427-cnj",
+          "nome": "Res. CNJ 427/2021 — proteção de vítimas/testemunhas",
+          "grupo": "Processual Penal e execução"
+        },
+        {
+          "norma_id": "lc-123",
+          "nome": "LC 123/2006 — Simples Nacional e microempresas",
+          "grupo": "Tributário e execução fiscal"
+        },
+        {
+          "norma_id": "lc-214",
+          "nome": "LC 214/2025 — reforma tributária",
+          "grupo": "Tributário e execução fiscal"
+        },
+        {
+          "norma_id": "lc-87",
+          "nome": "LC 87/1996 — Lei Kandir",
+          "grupo": "Tributário e execução fiscal"
+        },
+        {
+          "norma_id": "lc-465-sc",
+          "nome": "LC/SC 465/2009 — Tribunal Administrativo Tributário",
+          "grupo": "Tributário e execução fiscal"
+        },
+        {
+          "norma_id": "lei-sc-10297-1996",
+          "nome": "Lei/SC 10.297/1996 — ICMS",
+          "grupo": "Tributário e execução fiscal"
+        },
+        {
+          "norma_id": "lei-6745-sc",
+          "nome": "Lei/SC 6.745/1985 — Estatuto dos Servidores",
+          "grupo": "Administrativo e servidores"
+        },
+        {
+          "norma_id": "lc-491",
+          "nome": "LC/SC 491/2010 — processo administrativo disciplinar",
+          "grupo": "Administrativo e servidores"
+        },
+        {
+          "norma_id": "lc-101",
+          "nome": "LC 101/2000 — responsabilidade fiscal",
+          "grupo": "Financeiro e orçamento"
+        },
+        {
+          "norma_id": "lei-4320",
+          "nome": "Lei 4.320/1964 — finanças públicas",
+          "grupo": "Financeiro e orçamento"
+        },
+        {
+          "norma_id": "res-conama-237-1997",
+          "nome": "Res. CONAMA 237/1997 — licenciamento",
+          "grupo": "Ambiental e biodiversidade"
+        },
+        {
+          "norma_id": "lei-4591",
+          "nome": "Lei 4.591/1964 — condomínios e incorporações",
+          "grupo": "Urbanístico e imobiliário"
+        },
+        {
+          "norma_id": "lei-17492-sc",
+          "nome": "Lei/SC 17.492/2018 — urbanismo e parcelamento do solo",
+          "grupo": "Urbanístico e imobiliário"
+        },
+        {
+          "norma_id": "lei-9514",
+          "nome": "Lei 9.514/1997 — financiamento imobiliário",
+          "grupo": "Urbanístico e imobiliário"
+        },
+        {
+          "norma_id": "lei-10931-2004",
+          "nome": "Lei 10.931/2004 — patrimônio de afetação",
+          "grupo": "Urbanístico e imobiliário"
+        },
+        {
+          "norma_id": "lei-11101",
+          "nome": "Lei 11.101/2005 — recuperação judicial e falências",
+          "grupo": "Empresarial, cambiário e propriedade intelectual"
+        },
+        {
+          "norma_id": "lei-9279",
+          "nome": "Lei 9.279/1996 — propriedade industrial",
+          "grupo": "Empresarial, cambiário e propriedade intelectual"
+        },
+        {
+          "norma_id": "dec-57663",
+          "nome": "Decreto 57.663/1966 — Lei Uniforme de Genebra",
+          "grupo": "Empresarial, cambiário e propriedade intelectual"
+        },
+        {
+          "norma_id": "lei-5474",
+          "nome": "Lei 5.474/1968 — duplicatas",
+          "grupo": "Empresarial, cambiário e propriedade intelectual"
+        },
+        {
+          "norma_id": "lei-7357",
+          "nome": "Lei 7.357/1985 — cheque",
+          "grupo": "Empresarial, cambiário e propriedade intelectual"
+        },
+        {
+          "norma_id": "lei-9492",
+          "nome": "Lei 9.492/1997 — protesto",
+          "grupo": "Empresarial, cambiário e propriedade intelectual"
+        },
+        {
+          "norma_id": "lei-9656",
+          "nome": "Lei 9.656/1998 — planos privados de saúde",
+          "grupo": "Consumidor e saúde suplementar"
+        },
+        {
+          "norma_id": "lc-367-sc",
+          "nome": "LC/SC 367/2006 — magistratura catarinense",
+          "grupo": "Organização judiciária e magistratura"
+        },
+        {
+          "norma_id": "lc-339-sc",
+          "nome": "LC/SC 339/2006 — organização judiciária",
+          "grupo": "Organização judiciária e magistratura"
+        },
+        {
+          "norma_id": "lc-sc-413-2008",
+          "nome": "LC/SC 413/2008 — organização judiciária",
+          "grupo": "Organização judiciária e magistratura"
+        },
+        {
+          "norma_id": "rec-cnj-134-2022",
+          "nome": "Recomendação CNJ 134/2022 — versão atualizada",
+          "grupo": "Organização judiciária e magistratura"
+        },
+        {
+          "norma_id": "prov-cnj-149-2023",
+          "nome": "Provimento CNJ 149/2023 — normas extrajudiciais",
+          "grupo": "Registros públicos e notarial"
+        },
+        {
+          "norma_id": "lei-14382-2022",
+          "nome": "Lei 14.382/2022 — SERP",
+          "grupo": "Registros públicos e notarial"
+        },
+        {
+          "norma_id": "lei-8935",
+          "nome": "Lei 8.935/1994 — serviços notariais",
+          "grupo": "Registros públicos e notarial"
+        },
+        {
+          "norma_id": "res-cnj-35-2007",
+          "nome": "Res. CNJ 35/2007 — atos extrajudiciais de família",
+          "grupo": "Registros públicos e notarial"
+        },
+        {
+          "norma_id": "lei-8742",
+          "nome": "Lei 8.742/1993 — LOAS",
+          "grupo": "Previdenciário e assistência social"
+        },
+        {
+          "norma_id": "lc-sc-412-2008",
+          "nome": "LC/SC 412/2008 — RPPS catarinense",
+          "grupo": "Previdenciário e assistência social"
+        }
+      ]
+    }
+  ],
+  "saldo_prioritario_total_preservado": 233,
+  "metas_extras_fora_da_pagina": 30,
+  "nao_altera_producao_historica": true,
+  "nao_apaga_saldo_bloco_2": true,
+  "observacoes": [
+    "As 81 metas do Bloco 2 continuam pendentes, mas sem integrar a projeção de leitura obrigatória.",
+    "A classificação usa os saldos fechados de 15/12; recalcular os contadores ao registrar novas leituras.",
+    "A seleção TJRS 2026 antiga foi superada nesta página; preservada no arquivo histórico sprint-tjrs.json."
+  ],
+  "fonte_oficial": "kiraly-cmd/magistratura-central/base-mestre/legislacao-tjsc-blocos.json"
+}

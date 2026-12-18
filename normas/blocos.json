@@ -14,7 +14,7 @@
       "modalidade": "leitura_direta_obrigatoria",
       "uso_projecoes": true,
       "quantidade_normas": 31,
-      "metas_pendentes": 142,
+      "metas_pendentes": 141,
       "normas": [
         {
           "norma_id": "cf",
@@ -369,7 +369,7 @@
       ]
     }
   ],
-  "saldo_prioritario_total_preservado": 233,
+  "saldo_prioritario_total_preservado": 232,
   "metas_extras_fora_da_pagina": 30,
   "nao_altera_producao_historica": true,
   "nao_apaga_saldo_bloco_2": true,
@@ -377,7 +377,8 @@
     "As 81 metas do Bloco 2 continuam pendentes, mas sem integrar a projeção de leitura obrigatória.",
     "A classificação usa os saldos fechados de 15/12; recalcular os contadores ao registrar novas leituras.",
     "A seleção TJRS 2026 antiga foi superada nesta página; preservada no arquivo histórico sprint-tjrs.json.",
-    "18/12: Código Penal Militar (6) e Código Estadual do Meio Ambiente SC (4) transferidos ao Bloco 2. Lei das S/A aprovada no Bloco 2 sem inventar metas. Bloco 1:142, Bloco 2:91, prioritárias:233; Lei S/A adicionada como norma extra não quantificada."
+    "18/12: Código Penal Militar (6) e Código Estadual do Meio Ambiente SC (4) transferidos ao Bloco 2. Lei das S/A aprovada no Bloco 2 sem inventar metas. Bloco 1:142, Bloco 2:91, prioritárias:233; Lei S/A adicionada como norma extra não quantificada.",
+    "18/12: registro avulso Código Penal meta 2; Bloco 1 agora 141 metas."
   ],
   "fonte_oficial": "kiraly-cmd/magistratura-central/base-mestre/legislacao-tjsc-blocos.json",
   "ultima_reorganizacao": {

@@ -77,7 +77,7 @@ footer{padding:22px;text-align:center;color:#7b8a8f;font-size:12px}
 <div class="controls"><input class="search" id="search" type="search" placeholder="Buscar disciplina, lei, código, resolução…" aria-label="Pesquisar normas e disciplinas"><div class="buttons"><button id="expand" type="button">Expandir todos</button><button id="collapse" type="button">Recolher todos</button></div></div>
 <p class="info" id="result-info" role="status" aria-live="polite">Carregando relação…</p>
 <section id="groups" aria-label="Bloco 1 leitura obrigatória e Bloco 2 estudo via ChatGPT"></section>
-<p class="footnote"><strong>Critério:</strong> o Bloco 1 contém Constituição, Códigos, improbidade, Henry Borel, Marco Civil da Internet, arbitragem, execução fiscal, agrotóxicos, patrimônio genético, educação ambiental, Resolução CONAMA 378, Decreto-Lei 911 e todas as normas pendentes de infância e juventude e direitos humanos. O Bloco 2 contém as demais normas. A meta diária de 4 leituras aplica-se apenas ao Bloco 1 nas projeções; o Bloco 2 não tem cota diária aprovada. As 30 metas extras facultativas não aparecem nos totais prioritários. Esta página reflete o último saldo fechado e sua <a href="https://github.com/kiraly-cmd/palacio-site/blob/main/normas/blocos.json">classificação aprovada</a>, em conjunto com os <a href="https://github.com/kiraly-cmd/palacio-site/blob/main/normas/dados.json">dados oficiais espelhados</a>.</p>
+<p class="footnote"><strong>Critério:</strong> o Bloco 1 contém Constituição Federal, Códigos Civil, Penal, de Processo Civil, de Processo Penal e Tributário Nacional, improbidade, Henry Borel, Marco Civil, arbitragem, execução fiscal, agrotóxicos, patrimônio genético, educação ambiental, Resolução CONAMA 378, Decreto-Lei 911 e as normas de infância, juventude e direitos humanos. Código Penal Militar e Código Estadual do Meio Ambiente estão no Bloco 2, junto da Lei das S/A (esta ainda sem metas quantificadas). O Bloco 2 contém as demais normas. A meta diária de 4 leituras aplica-se apenas ao Bloco 1 nas projeções; o Bloco 2 não tem cota diária aprovada. As 30 metas extras facultativas não aparecem nos totais prioritários. Esta página reflete o último saldo fechado e sua <a href="https://github.com/kiraly-cmd/palacio-site/blob/main/normas/blocos.json">classificação aprovada</a>, em conjunto com os <a href="https://github.com/kiraly-cmd/palacio-site/blob/main/normas/dados.json">dados oficiais espelhados</a>.</p>
 </main><footer>Palácios da Memória · Magistratura</footer>
 <script>
 "use strict";
@@ -145,6 +145,20 @@ function render(){
   desc.textContent=b.id==="1"?"Leitura direta obrigatória: meta vigente de 4 metas por dia regular (segunda a sábado), respeitando bloqueios.":"Demais normas: estudo guiado via ChatGPT, sem cota diária obrigatória definida.";
   block.append(desc);
   const container=document.createElement("div");container.className="block-groups";
+  if(b.id==="2"&&Array.isArray(selection.normas_adicionais_sem_metas)){
+   const additional=document.createElement("div");additional.className="group";
+   const caption=document.createElement("div");caption.className="norms";
+   const heading=document.createElement("p");heading.className="group-title";heading.textContent="Normas incluídas sem metas quantificadas";heading.style.padding="14px 0 3px";caption.append(heading);
+   for(const n of selection.normas_adicionais_sem_metas){
+    if(term&&!normal(n.nome).includes(term)&&!normal(n.grupo).includes(term)&&!blockMatch)continue;
+    const row=document.createElement("div");row.className="norm";
+    const left=document.createElement("div");const label=document.createElement("div");label.className="norm-title";label.textContent=n.nome;
+    const info=document.createElement("div");info.className="norm-metas";info.textContent="Estudo via ChatGPT · recorte/metas ainda não definidos";
+    const indicator=document.createElement("span");indicator.className="count";indicator.textContent="—";indicator.setAttribute("aria-label","Sem metas quantificadas");
+    left.append(label,info);row.append(left,indicator);caption.append(row);
+   }
+   if(caption.children.length>1){additional.append(caption);container.append(additional);}
+  }
   const blockMatch=normal(b.titulo).includes(term);
   for(const g of b.grupos){
    const matches=g.normas.filter(n=>!term||blockMatch||normal(g.nome).includes(term)||normal(n.nome).includes(term)||n.metas_pendentes.some(m=>normal(m).includes(term)));

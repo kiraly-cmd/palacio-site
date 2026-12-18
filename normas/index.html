@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#203746">
-<meta name="description" content="Consulta de legislação pendente TJSC, dividida entre Blocos A e B do Sprint TJRS e Bloco C do Plano Global.">
-<title>Legislação pendente | Palácios da Memória</title>
+<meta name="description" content="Legislação TJSC: Bloco 1 de leitura obrigatória e Bloco 2 de estudo guiado via ChatGPT.">
+<title>Legislação TJSC — Dois blocos | Palácios da Memória</title>
 <style>
 :root{color-scheme:light;--ink:#203746;--muted:#60727c;--teal:#246b72;--line:#d4dcd9;--paper:#f3f5f4}
 *{box-sizing:border-box}
@@ -52,142 +52,129 @@ button:hover{border-color:#246b72}
 .footnote{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);max-width:880px}
 footer{padding:22px;text-align:center;color:#7b8a8f;font-size:12px}
 @media(max-width:650px){.sprint-overview{grid-template-columns:repeat(2,minmax(0,1fr))}.block{padding:14px}.sprint-stat{padding:12px}main{padding:37px 16px 55px}.header-inner{padding:16px}.numbers{gap:8px}.stat{padding:13px 12px}.stat strong{font-size:27px}.stat span{font-size:11px}.group summary{padding:15px 13px;gap:9px}.group-count{font-size:11px}.norms{padding:5px 12px 12px}.norm-title{font-size:14px}}
+
+.block-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.block-summary .sprint-stat{padding:17px 19px}.mode-label{display:inline-block;color:#246b72;font-weight:750;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-top:6px}
+.block-1{border-top:5px solid #246b72}.block-2{border-top:5px solid #7c8b96}
+.block-head{align-items:center}.norm-metas{line-height:1.5}
+.summary-line{font-weight:700;margin:10px 0 20px}.hint{color:var(--muted);font-size:13px;margin-top:10px}
+@media(max-width:650px){.block-summary{grid-template-columns:1fr}main{padding-top:38px}}
 </style>
 </head>
 <body>
 <header><div class="header-inner"><div class="brand">Magistratura · Palácios da Memória</div><a class="back" href="../">← Voltar ao Palácio</a></div></header>
 <main>
-<div class="kicker">Consulta provisória · TJRS + Plano Global TJSC</div>
+<div class="kicker">Consulta provisória · Plano Global TJSC</div>
 <h1>Legislação pendente</h1>
-<p class="lead">Três blocos: A — Códigos selecionados para o Sprint TJRS; B — legislação especial selecionada; C — demais metas pendentes do Plano Global TJSC. A distribuição acompanha os fechamentos diários, sem duplicar metas.</p>
-<div class="numbers" aria-label="Resumo de pendências">
-<div class="stat"><strong id="total-metas">—</strong><span>Metas prioritárias</span></div>
+<p class="lead">Agora em <strong>dois blocos por modalidade de estudo</strong>. O Bloco 1 é de leitura direta obrigatória; o Bloco 2 será estudado com apoio do ChatGPT. Todas as metas pendentes são preservadas e não há duplicações.</p>
+<div class="numbers" aria-label="Resumo completo de pendências">
+<div class="stat"><strong id="total-metas">—</strong><span>Metas prioritárias pendentes</span></div>
 <div class="stat"><strong id="total-normas">—</strong><span>Normas pendentes</span></div>
 <div class="stat"><strong id="total-grupos">—</strong><span>Disciplinas</span></div>
 </div>
-<p class="meta" id="source-date">Carregando último fechamento confirmado…</p>
-<section class="sprint-overview" id="sprint-overview" aria-label="Resumo do Sprint TJRS"></section>
-<div class="controls"><input class="search" id="search" type="search" placeholder="Buscar bloco, disciplina, lei, código, resolução…" aria-label="Pesquisar normas e disciplinas"><div class="buttons"><button id="expand" type="button">Expandir todos</button><button id="collapse" type="button">Recolher todos</button></div></div>
+<p class="meta" id="source-date">Carregando índice oficial…</p>
+<div class="block-summary" id="block-summary" aria-label="Totais por modalidade"></div>
+<div class="controls"><input class="search" id="search" type="search" placeholder="Buscar disciplina, lei, código, resolução…" aria-label="Pesquisar normas e disciplinas"><div class="buttons"><button id="expand" type="button">Expandir todos</button><button id="collapse" type="button">Recolher todos</button></div></div>
 <p class="info" id="result-info" role="status" aria-live="polite">Carregando relação…</p>
-<section id="groups" aria-label="Blocos A, B e C de legislação pendente"></section>
-<p class="footnote"><strong>Como funciona:</strong> os saldos são uma cópia de consulta do último fechamento oficial na Base Mestre; a seleção TJRS está em arquivo separado. Atividades registradas durante um dia aberto só aparecem depois do fechamento e da sincronização deste arquivo. As metas extras facultativas não estão incluídas nos totais prioritários. Os <a href="https://github.com/kiraly-cmd/palacio-site/blob/main/normas/dados.json">dados das pendências</a> e a <a href="https://github.com/kiraly-cmd/palacio-site/blob/main/normas/sprint-tjrs.json">seleção do Sprint TJRS</a> podem ser conferidos no GitHub. Este painel é temporário e poderá ser desativado quando todas as metas forem concluídas.</p>
+<section id="groups" aria-label="Bloco 1 leitura obrigatória e Bloco 2 estudo via ChatGPT"></section>
+<p class="footnote"><strong>Critério:</strong> o Bloco 1 contém Constituição, Códigos, improbidade, Henry Borel, Marco Civil da Internet, arbitragem, execução fiscal, agrotóxicos, patrimônio genético, educação ambiental, Resolução CONAMA 378, Decreto-Lei 911 e todas as normas pendentes de infância e juventude e direitos humanos. O Bloco 2 contém as demais normas. A meta diária de 4 leituras aplica-se apenas ao Bloco 1 nas projeções; o Bloco 2 não tem cota diária aprovada. As 30 metas extras facultativas não aparecem nos totais prioritários. Esta página reflete o último saldo fechado e sua <a href="https://github.com/kiraly-cmd/palacio-site/blob/main/normas/blocos.json">classificação aprovada</a>, em conjunto com os <a href="https://github.com/kiraly-cmd/palacio-site/blob/main/normas/dados.json">dados oficiais espelhados</a>.</p>
 </main><footer>Palácios da Memória · Magistratura</footer>
 <script>
 "use strict";
-const groupsEl=document.getElementById("groups");
-const searchEl=document.getElementById("search");
-const statusEl=document.getElementById("result-info");
-const overviewEl=document.getElementById("sprint-overview");
+const groupsEl=document.getElementById("groups"),searchEl=document.getElementById("search"),statusEl=document.getElementById("result-info"),overviewEl=document.getElementById("block-summary");
 let source=null,selection=null;
 const normal=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-const escapeHtml=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const countMetas=normas=>normas.reduce((total,n)=>total+n.metas_pendentes.length,0);
-function card(title,value,label){
- const el=document.createElement("div");el.className="sprint-stat";
- const strong=document.createElement("strong");strong.textContent=String(value);
- const caption=document.createElement("span");caption.textContent=title+" · "+label;
- el.append(strong,caption);return el;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const countMetas=norms=>norms.reduce((a,n)=>a+n.metas_pendentes.length,0);
+function classify(){
+ const pending=new Map(),all=[];
+ for(const g of source.grupos)for(const n of g.normas){if(pending.has(n.nome))throw Error("Norma duplicada no índice: "+n.nome);pending.set(n.nome,{...n,grupo:g.nome});all.push({...n,grupo:g.nome})}
+ const result=[],used=new Set();
+ for(const b of selection.blocos){
+  const byGroup=new Map();
+  for(const chosen of b.normas){
+   const n=pending.get(chosen.nome);
+   if(!n)throw Error("Norma não localizada no índice: "+chosen.nome);
+   if(n.grupo!==chosen.grupo)throw Error("Grupo divergente: "+chosen.nome);
+   if(used.has(chosen.nome))throw Error("Norma duplicada entre blocos: "+chosen.nome);
+   used.add(chosen.nome);
+   if(!byGroup.has(n.grupo))byGroup.set(n.grupo,[]);
+   byGroup.get(n.grupo).push(n);
+  }
+  const entries=source.grupos.filter(g=>byGroup.has(g.nome)).map(g=>({nome:g.nome,normas:byGroup.get(g.nome)}));
+  const metas=entries.reduce((v,g)=>v+countMetas(g.normas),0);
+  if(metas!==b.metas_pendentes||used.size>all.length)throw Error("Totais do bloco divergentes: "+b.id);
+  result.push({...b,grupos:entries,metas});
+ }
+ if(result.length!==2||used.size!==all.length||result.reduce((a,b)=>a+b.metas,0)!==source.metas_prioritarias_pendentes)throw Error("A divisão de metas não concilia com o índice.");
+ return result;
 }
-function buildGroups(){
- const reference=new Map();
- for(const g of source.grupos)for(const n of g.normas)reference.set(n.nome,{...n,grupo:g.nome});
- const used=new Set(),outputs=[];
- for(const bloco of selection.blocos){
-  const norms=[];
-  for(const chosen of bloco.normas){
-   const found=reference.get(chosen.nome);if(!found)continue;
-   const pending=chosen.metas.filter(meta=>found.metas_pendentes.includes(meta));
-   if(!pending.length)continue;
-   for(const meta of pending){const key=chosen.nome+"\u0000"+meta;if(used.has(key))throw new Error("Meta duplicada no Sprint: "+key);used.add(key);}
-   norms.push({nome:chosen.nome,grupo:found.grupo,metas_pendentes:pending,quantidade_metas:pending.length});
-  }
-  outputs.push({id:bloco.id,titulo:bloco.titulo,normas:norms,selectedCount:bloco.normas.reduce((total,n)=>total+n.metas.length,0)});
- }
- const otherGroups=[];
- for(const group of source.grupos){
-  const norms=[];
-  for(const n of group.normas){
-   const pending=n.metas_pendentes.filter(meta=>!used.has(n.nome+"\u0000"+meta));
-   if(pending.length)norms.push({nome:n.nome,grupo:group.nome,metas_pendentes:pending,quantidade_metas:pending.length});
-  }
-  if(norms.length)otherGroups.push({nome:group.nome,normas:norms});
- }
- const selected=outputs.reduce((sum,b)=>sum+countMetas(b.normas),0);
- const other=otherGroups.reduce((sum,g)=>sum+countMetas(g.normas),0);
- if(selected+other!==source.metas_prioritarias_pendentes)throw new Error("Conciliação de metas falhou: "+(selected+other));
- return {outputs,otherGroups,selected,other};
+function stats(label,number,description){
+ const div=document.createElement("div");div.className="sprint-stat";
+ const strong=document.createElement("strong");strong.textContent=number.toLocaleString("pt-BR");
+ const caption=document.createElement("span");caption.textContent=label+" · "+description;
+ div.append(strong,caption);return div;
 }
 function makeNorm(n){
- const item=document.createElement("div");item.className="norm";
- const left=document.createElement("div"),heading=document.createElement("div");heading.className="norm-title";heading.textContent=n.nome;
- const metas=document.createElement("div");metas.className="norm-metas";metas.textContent="Metas pendentes: "+n.metas_pendentes.join(", ");
- left.append(heading,metas);
- const right=document.createElement("span");right.className="count";right.textContent=String(n.quantidade_metas);
- right.setAttribute("aria-label",n.quantidade_metas+" metas pendentes");
- item.append(left,right);return item;
+ const node=document.createElement("div");node.className="norm";
+ const left=document.createElement("div"),title=document.createElement("div"),meta=document.createElement("div"),count=document.createElement("span");
+ title.className="norm-title";title.textContent=n.nome;meta.className="norm-metas";meta.textContent="Metas pendentes: "+n.metas_pendentes.join(", ");
+ count.className="count";count.textContent=n.metas_pendentes.length;count.setAttribute("aria-label",n.metas_pendentes.length+" metas pendentes");
+ left.append(title,meta);node.append(left,count);return node;
 }
-function makeDetails(title,norms,term){
- const details=document.createElement("details");details.className="group";details.open=!!term;
- const summary=document.createElement("summary");
- const label=document.createElement("span");label.className="group-title";label.textContent=title;
- const count=document.createElement("span");count.className="group-count";count.textContent=norms.length+" normas · "+countMetas(norms)+" metas";
- summary.append(label,count);details.append(summary);
- const list=document.createElement("div");list.className="norms";
- for(const n of norms)list.append(makeNorm(n));
- details.append(list);return details;
-}
-function makeBlock(id,title,description,count,groups,term){
- const section=document.createElement("section");section.className="block";section.id="bloco-"+id.toLowerCase();
- const head=document.createElement("div");head.className="block-head";
- const h=document.createElement("h2");h.textContent=title;
- const total=document.createElement("span");total.className="block-count";total.textContent=count+" metas pendentes";
- head.append(h,total);section.append(head);
- const desc=document.createElement("p");desc.className="block-description";desc.textContent=description;section.append(desc);
- const container=document.createElement("div");container.className="block-groups";
- for(const g of groups)if(g.normas.length)container.append(makeDetails(g.nome,g.normas,term));
- if(!container.children.length){const empty=document.createElement("p");empty.className="block-empty";empty.textContent="Nenhuma meta pendente encontrada neste bloco.";container.append(empty);}
- section.append(container);return section;
+function makeGroup(name,norms,expand){
+ const details=document.createElement("details");details.className="group";details.open=expand;
+ const summ=document.createElement("summary"),nameEl=document.createElement("span"),count=document.createElement("span");
+ nameEl.className="group-title";nameEl.textContent=name;count.className="group-count";count.textContent=norms.length+" normas · "+countMetas(norms)+" metas";
+ summ.append(nameEl,count);details.append(summ);
+ const list=document.createElement("div");list.className="norms";for(const n of norms)list.append(makeNorm(n));details.append(list);return details;
 }
 function render(){
  if(!source||!selection)return;
- const term=normal(searchEl.value.trim());groupsEl.innerHTML="";
- let {outputs,otherGroups,selected,other}=buildGroups(),visible=0,metas=0;
- overviewEl.innerHTML="";
- overviewEl.append(card("Bloco A",countMetas(outputs[0].normas),"códigos pendentes"),card("Bloco B",countMetas(outputs[1].normas),"legislação especial pendente"),card("Bloco C",other,"demais metas TJSC"),card("Vagas TJRS",selection.vagas_nao_preenchidas,"a definir"));
- const note=document.createElement("p");note.className="sprint-note";
- note.textContent="Sprint TJRS: "+selection.metas_selecionadas_iniciais+" metas selecionadas ("+selection.blocos.map(b=>b.normas.reduce((total,n)=>total+n.metas.length,0)+" no "+b.id).join(" e ")+") em uma capacidade de "+selection.capacidade_planejada_metas+". "+selection.vagas_nao_preenchidas+" vagas ainda não preenchidas. Contadores dos blocos consideram apenas metas pendentes no último fechamento.";
- overviewEl.append(note);
- const defs=[...outputs.map(b=>({id:b.id,title:b.titulo,desc:"Metas selecionadas para o Sprint TJRS; somente as ainda pendentes são exibidas.",groups:[{nome:"Seleção TJRS",normas:b.normas}]})),{id:"C",title:"Bloco C - Demais pendentes do Plano Global TJSC",desc:"Metas prioritárias ainda não selecionadas para o Sprint TJRS, agrupadas por disciplina. Inclui diplomas parcialmente selecionados nos outros blocos.",groups:otherGroups}];
- for(const b of defs){
-  const blockMatches=normal(b.title).includes(term);
-  const shown=b.groups.map(g=>({nome:g.nome,normas:g.normas.filter(n=>!term||blockMatches||normal(g.nome).includes(term)||normal(n.nome).includes(term)||n.metas_pendentes.some(m=>normal(m).includes(term)))})).filter(g=>g.normas.length);
-  const c=shown.reduce((sum,g)=>sum+countMetas(g.normas),0),n=shown.reduce((sum,g)=>sum+g.normas.length,0);
-  if(!shown.length&&term)continue;
-  visible+=n;metas+=c;
-  groupsEl.append(makeBlock(b.id,b.title,b.desc,c,shown,term));
+ const blocks=classify(),term=normal(searchEl.value.trim());groupsEl.replaceChildren();
+ let totalShown=0,shownNorms=0;
+ overviewEl.replaceChildren();
+ for(const b of blocks)overviewEl.append(stats("Bloco "+b.id,b.metas,b.id==="1"?"leitura obrigatória":"estudo via ChatGPT"));
+ for(const b of blocks){
+  const block=document.createElement("section");block.className="block block-"+b.id;block.id="bloco-"+b.id;
+  const heading=document.createElement("div");heading.className="block-head";
+  const h2=document.createElement("h2");h2.textContent=b.titulo;
+  const overall=document.createElement("span");overall.className="block-count";overall.textContent=b.metas+" metas pendentes";
+  heading.append(h2,overall);block.append(heading);
+  const desc=document.createElement("p");desc.className="block-description";
+  desc.textContent=b.id==="1"?"Leitura direta obrigatória: meta vigente de 4 metas por dia regular (segunda a sábado), respeitando bloqueios.":"Demais normas: estudo guiado via ChatGPT, sem cota diária obrigatória definida.";
+  block.append(desc);
+  const container=document.createElement("div");container.className="block-groups";
+  const blockMatch=normal(b.titulo).includes(term);
+  for(const g of b.grupos){
+   const matches=g.normas.filter(n=>!term||blockMatch||normal(g.nome).includes(term)||normal(n.nome).includes(term)||n.metas_pendentes.some(m=>normal(m).includes(term)));
+   if(!matches.length)continue;
+   shownNorms+=matches.length;totalShown+=countMetas(matches);container.append(makeGroup(g.nome,matches,!!term));
+  }
+  if(!container.children.length){const none=document.createElement("p");none.className="block-empty";none.textContent=term?"Sem resultados neste bloco.":"Sem metas pendentes neste bloco.";container.append(none);}
+  block.append(container);groupsEl.append(block);
  }
- if(!groupsEl.children.length)groupsEl.innerHTML='<p class="empty">Nenhuma meta encontrada para essa pesquisa.</p>';
- statusEl.textContent=term?metas+" metas encontradas em "+visible+" registros de normas nos blocos.":"Distribuição sem duplicação: "+selected+" metas pendentes no Sprint TJRS e "+other+" nas demais pendências TJSC ("+source.metas_prioritarias_pendentes+" no total).";
+ statusEl.textContent=term?totalShown+" metas encontradas em "+shownNorms+" registros.":"Distribuição integral: "+blocks[0].metas+" metas de leitura obrigatória e "+blocks[1].metas+" metas via ChatGPT, sem duplicações.";
 }
-document.getElementById("expand").addEventListener("click",()=>{document.querySelectorAll("details.group").forEach(e=>e.open=true)});
-document.getElementById("collapse").addEventListener("click",()=>{document.querySelectorAll("details.group").forEach(e=>e.open=false)});
+document.getElementById("expand").addEventListener("click",()=>document.querySelectorAll("details.group").forEach(d=>d.open=true));
+document.getElementById("collapse").addEventListener("click",()=>document.querySelectorAll("details.group").forEach(d=>d.open=false));
 searchEl.addEventListener("input",render);
 Promise.all([
- fetch("./dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Falha ao carregar pendências: HTTP "+r.status);return r.json()}),
- fetch("./sprint-tjrs.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Falha ao carregar Sprint TJRS: HTTP "+r.status);return r.json()})
-]).then(([data,sprint])=>{
- if(!Array.isArray(data.grupos)||typeof data.metas_prioritarias_pendentes!=="number")throw new Error("Estrutura de pendências inválida");
- if(!Array.isArray(sprint.blocos)||sprint.blocos.length!==2||sprint.blocos[0].id!=="A"||sprint.blocos[1].id!=="B")throw new Error("Estrutura de seleção TJRS inválida");
- source=data;selection=sprint;
- const audit=buildGroups();
+ fetch("./dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Índice HTTP "+r.status);return r.json()}),
+ fetch("./blocos.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Classificação HTTP "+r.status);return r.json()})
+]).then(([data,blocks])=>{
+ if(!Array.isArray(data.grupos)||!Array.isArray(blocks.blocos)||blocks.blocos.length!==2)throw Error("Formato de dados inválido.");
+ source=data;selection=blocks;
+ const computed=classify();
  document.getElementById("total-metas").textContent=data.metas_prioritarias_pendentes.toLocaleString("pt-BR");
  document.getElementById("total-normas").textContent=data.normas_pendentes.toLocaleString("pt-BR");
  document.getElementById("total-grupos").textContent=data.grupos.length.toLocaleString("pt-BR");
- const date=data.atualizado_apos_fechamento.split("-").reverse().join("/");
- document.getElementById("source-date").innerHTML="<strong>Último fechamento sincronizado: "+escapeHtml(date)+"</strong> · "+data.metas_extras_fora_indice+" metas extras facultativas fora deste painel.";
+ const format=s=>String(s).split("-").reverse().join("/");
+ document.getElementById("source-date").textContent="Saldo confirmado em "+format(data.atualizado_apos_fechamento)+" · Organização aprovada em "+format(blocks.aprovacao)+" · "+data.metas_extras_fora_indice+" metas extras fora deste painel.";
  render();
 }).catch(err=>{
- statusEl.textContent="Não foi possível carregar ou conciliar os dados: "+err.message;
- groupsEl.innerHTML='<p class="error">Confira os arquivos de pendências e de seleção do Sprint TJRS no GitHub.</p>';
+ statusEl.textContent="Não foi possível carregar ou conciliar: "+err.message;
+ groupsEl.innerHTML='<p class="error">Confira os dados oficiais e o arquivo de classificação no GitHub. Nenhuma contagem foi inventada.</p>';
 });
-</script></body></html>
+</script>
+</body></html>

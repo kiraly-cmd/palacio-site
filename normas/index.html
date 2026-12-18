@@ -145,6 +145,7 @@ function render(){
   desc.textContent=b.id==="1"?"Leitura direta obrigatória: meta vigente de 4 metas por dia regular (segunda a sábado), respeitando bloqueios.":"Demais normas: estudo guiado via ChatGPT, sem cota diária obrigatória definida.";
   block.append(desc);
   const container=document.createElement("div");container.className="block-groups";
+  const blockMatch=normal(b.titulo).includes(term);
   if(b.id==="2"&&Array.isArray(selection.normas_adicionais_sem_metas)){
    const additional=document.createElement("div");additional.className="group";
    const caption=document.createElement("div");caption.className="norms";
@@ -159,7 +160,6 @@ function render(){
    }
    if(caption.children.length>1){additional.append(caption);container.append(additional);}
   }
-  const blockMatch=normal(b.titulo).includes(term);
   for(const g of b.grupos){
    const matches=g.normas.filter(n=>!term||blockMatch||normal(g.nome).includes(term)||normal(n.nome).includes(term)||n.metas_pendentes.some(m=>normal(m).includes(term)));
    if(!matches.length)continue;

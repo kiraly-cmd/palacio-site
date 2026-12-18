@@ -756,5 +756,20 @@
         }
       ]
     }
-  ]
+  ],
+  "organizacao_vigente": {
+    "aprovada": "2026-12-18",
+    "arquivo": "normas/blocos.json",
+    "bloco_1_leitura_obrigatoria": {
+      "normas": 33,
+      "metas": 152
+    },
+    "bloco_2_estudo_via_chatgpt": {
+      "normas": 35,
+      "metas": 81
+    },
+    "metas_prioritarias_conservadas": 233,
+    "metas_extras_fora_indice": 30,
+    "projecao_inclui_apenas_bloco_1": true
+  }
 }

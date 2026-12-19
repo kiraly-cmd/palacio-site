@@ -1,9 +1,9 @@
 {
   "tipo": "indice_publico_legislacao_tjsc_pendentes",
   "data_base": "2026-12-18",
-  "atualizado_apos_fechamento": "2026-12-18 (registro avulso)",
+  "atualizado_apos_fechamento": "2026-12-18 (consolidação de registros contínuos)",
   "fonte": "Base Mestre privada — índice temático de legislação prioritária TJSC",
-  "metas_prioritarias_pendentes": 232,
+  "metas_prioritarias_pendentes": 230,
   "normas_pendentes": 68,
   "metas_extras_fora_indice": 30,
   "grupos": [
@@ -120,14 +120,12 @@
     },
     {
       "nome": "Penal",
-      "quantidade_metas": 17,
+      "quantidade_metas": 15,
       "normas": [
         {
           "nome": "Código Penal",
-          "quantidade_metas": 16,
+          "quantidade_metas": 14,
           "metas_pendentes": [
-            "3",
-            "4",
             "5",
             "6",
             "7",
@@ -761,14 +759,14 @@
     "arquivo": "normas/blocos.json",
     "bloco_1_leitura_obrigatoria": {
       "normas": 31,
-      "metas": 141
+      "metas": 139
     },
     "bloco_2_estudo_via_chatgpt": {
       "normas": 37,
       "metas": 91,
       "normas_adicionais_sem_metas": 1
     },
-    "metas_prioritarias_conservadas": 232,
+    "metas_prioritarias_conservadas": 230,
     "metas_extras_fora_indice": 30,
     "projecao_inclui_apenas_bloco_1": true,
     "normas_adicionais_sem_metas": [

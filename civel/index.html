@@ -199,14 +199,17 @@ button.chapter-box.is-expanded{box-shadow:0 0 0 3px #b9d8d3,0 7px 20px rgba(19,4
 .anchor-first .anchor-toggle{color:#dce9e8}
 .anchor-first .anchor-concept{color:#d7e6e6;border-top-color:#547481}
 .bf-panel{max-width:1100px;width:100%;box-sizing:border-box;padding:12px 18px;color:#223943;line-height:1.6;overflow-wrap:anywhere}.bf-panel details{margin:5px 0 5px 12px}.bf-panel summary{cursor:pointer;font-weight:600}.bf-panel h2{font-size:17px;margin:12px 0}.bf-row{padding:8px 0;border-bottom:1px solid #e2e7e5;font-size:14px}.bf-row a{white-space:normal;text-decoration:underline;text-underline-offset:2px}.bf-row .lei{color:#1d4ed8}.bf-row .stf{color:#7e22ce}.bf-row .stj{color:#166534}.bf-row .sumula{background:#fef08a;padding:0 2px;border-radius:2px}.bf-row .sv{color:#b91c1c}.bf-row .qualificado{font-weight:700}.bf-fli{margin:0!important}.bf-fli summary{display:inline;font-size:12px;color:#49636b}.bf-fli p{margin:4px 0 2px;padding-left:12px;border-left:2px solid #d6e3e0}.bf-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 6px}.bf-line .bf-fli{display:inline-block}.bf-panel .bf-row details[open]{display:block;flex-basis:100%}@media(max-width:600px){.view-tab{padding:9px 4px;font-size:11px}.bf-panel{padding:8px}.bf-panel details{margin-left:4px}}
+
+.flow.blocks-view{width:100%;min-width:0;max-width:100%;box-sizing:border-box;zoom:1;padding:7px 5px 28px}.flow.blocks-view:before{display:none;content:none}.blocks-view .bf-panel{width:100%;max-width:1100px;min-width:0;background:#fff;border:1px solid #d6e3e0;border-radius:12px;padding:16px 20px}.blocks-view .bf-panel>details{margin-left:0}.blocks-view .bf-panel summary{color:#194c70}.blocks-view .bf-line{display:block}.blocks-view .bf-line>span{display:inline}.blocks-view .bf-row .bf-fli{display:inline}.blocks-view .bf-row .bf-fli[open]{display:block}.blocks-view .bf-fli summary{display:inline-block;margin-left:6px;border:1px solid #d6e3e0;border-radius:5px;padding:0 6px;background:#f5f9fa}.blocks-view .bf-fli p{display:block}.blocks-view .bf-panel details{min-width:0}.blocks-view .bf-panel summary{overflow-wrap:anywhere}@media(max-width:600px){.blocks-view .bf-panel{padding:10px 8px}.blocks-view .bf-row{font-size:13px}}
 </style><!-- Teste de sincronização GitHub privada → pública: 2026-10-28; nenhum conteúdo jurídico alterado. --></head><body>
-<nav class="portal-return" aria-label="Navegação entre palácios"><a href="../">← Voltar aos Palácios</a> <button type="button" class="view-tab" role="tab" id="tab-blocks" aria-controls="viewport" aria-selected="false" onclick="setViewMode('blocks')" onkeydown="handleViewTabs(event)">Blocos de Fundamentação</button>
+<nav class="portal-return" aria-label="Navegação entre palácios"><a href="../">← Voltar aos Palácios</a> 
 </nav>
 <header class="hero"><div class="brand"><div class="emblem">§</div><div><div class="kicker">Magistratura · Palácio da Memória</div><h1>Fluxo integral da sentença cível</h1><p>Uma sequência · Âncoras verticalizadas · Expansões laterais</p></div></div>
 <div class="controls"><input id="search" type="search" placeholder="Buscar artigo ou assunto" aria-label="Buscar no fluxo" oninput="search(this.value)"><button class="action" id="recall" onclick="toggleRecall()">Modo recordar</button><button class="action" id="closeall" onclick="closeAll()">Recolher</button><button class="action" onclick="setZoom(-.1)" aria-label="Diminuir zoom">−</button><span class="chip" id="zoomlabel">100%</span><button class="action" onclick="setZoom(.1)" aria-label="Aumentar zoom">+</button><button class="action dark" onclick="fitZoom()">Ajustar visão</button></div></header>
 <nav class="view-tabs" role="tablist" aria-label="Visualizações da Sentença Cível">
  <button type="button" class="view-tab" role="tab" id="tab-general" aria-controls="viewport" aria-selected="true" onclick="setViewMode('general')" onkeydown="handleViewTabs(event)">Estrutura Geral</button>
  <button type="button" class="view-tab" role="tab" id="tab-topics" aria-controls="viewport" aria-selected="false" onclick="setViewMode('topics')" onkeydown="handleViewTabs(event)">Temas Específicos de Sentença Cível</button>
+ <button type="button" class="view-tab" role="tab" id="tab-blocks" aria-controls="viewport" aria-selected="false" onclick="setViewMode('blocks')" onkeydown="handleViewTabs(event)">Blocos de Fundamentação</button>
 </nav>
 <div class="intro"><p id="intro-guidance"><strong>Como percorrer:</strong> clique em <strong>Relatório, Fundamentação ou Dispositivo</strong> para expandir ou recolher cada parte. Em Fundamentação aparecem as âncoras 2.1 a 2.8; em Dispositivo, 3.1 a 3.3. Clique em uma âncora para abrir seus desdobramentos <strong>ao lado</strong>; clique no desdobramento para abrir seus fundamentos ainda mais à direita. Nas fichas, clique em um <strong>número de artigo</strong> para abrir seu texto legal em uma quarta caixa lateral. O eixo principal permanece sempre visível, sem trocar de página.</p><div class="stats" id="stats">12 âncoras</div><div class="review-bar" aria-label="Controle de validação de lembranças"><span id="review-summary">Carregando validações…</span><button type="button" onclick="exportReviews()" title="Baixar relatório JSON das lembranças validadas e pendentes para enviar ao ChatGPT">Exportar relatório</button><label class="review-import">Importar<input id="review-file" type="file" accept=".json,application/json" onchange="importReviews(this.files?.[0]);this.value=''" aria-label="Importar backup de validações"></label></div></div>
 <main class="viewport" id="viewport" role="tabpanel" aria-labelledby="tab-general" aria-label="Fluxograma completo da sentença"><div id="flow" class="flow" aria-label="Âncoras em sequência vertical"></div></main>
@@ -231,7 +234,7 @@ function showBlocks(){
  document.querySelector('#stats').textContent='1 instituto · '+BLOCKS.gatilhos.length+' gatilhos';
  document.querySelector('#tab-general').setAttribute('aria-selected','false');document.querySelector('#tab-topics').setAttribute('aria-selected','false');document.querySelector('#tab-blocks').setAttribute('aria-selected','true');document.querySelector('#viewport').setAttribute('aria-labelledby','tab-blocks');
  document.querySelector('#search').placeholder='Buscar instituto, gatilho ou referência';document.querySelector('#intro-guidance').innerHTML='<strong>Blocos de Fundamentação:</strong> recuperação de fundamentos em formato MAPA. FLI individual.';
- flow.classList.toggle('law-open',false);flow.innerHTML=renderBlocks();document.querySelector('#closeall').disabled=false;
+ flow.classList.toggle('law-open',false);flow.classList.toggle('blocks-view',true);flow.innerHTML=renderBlocks();document.querySelector('#closeall').disabled=false;document.querySelector('#viewport').scrollLeft=0;document.querySelector('#floating-hscroll').hidden=true;
 }
 
 const visibleAnchors=()=>viewMode==='topics'?THEMES:DATA;
@@ -300,6 +303,7 @@ async function importReviews(file){
 }
 function render(){
  if(viewMode==='blocks'){showBlocks();return;}
+ flow.classList.toggle('blocks-view',false);
  document.querySelector('#tab-blocks').setAttribute('aria-selected','false');
  // Todos os cliques reconstroem o fluxograma; conservar a referência visual e
  // o foco do controle acionado evita saltos nos agrupamentos altos (2.1/2.2).
@@ -832,6 +836,7 @@ const floatingBar=document.querySelector('#floating-hscroll');
 const floatingTrack=document.querySelector('#floating-hscroll-track');
 const floatingContent=document.querySelector('#floating-hscroll-content');
 function refreshFloatingScroll(){
+ if(viewMode==='blocks'){floatingBar.hidden=true;return;}
  const distance=Math.max(0,mainViewport.scrollWidth-mainViewport.clientWidth);
  floatingBar.hidden=distance<=2;
  if(floatingBar.hidden)return;
